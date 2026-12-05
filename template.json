@@ -1,5 +1,5 @@
 {
-  "name": "Plane v1 Project Hub",
+  "name": "Plane Project Hub",
   "description": "Issues, sprints, docs and roadmaps. Full Plane stack, no per-seat fees.",
   "category": "Other",
   "tags": [
@@ -781,5 +781,6 @@
   },
   "buckets": [
     "Bucket"
-  ]
+  ],
+  "idSeed": "Plane v1 Project Hub"
 }

@@ -1,10 +1,10 @@
-# Plane v1 Project Hub — Railway template spec
+# Plane Project Hub — Railway template spec
 
 ## Listing
 
 | Field | Value |
 |---|---|
-| Name | **Plane v1 Project Hub** (version label `v1` = Plane major version; Plane tags releases `v1.x.y`) |
+| Name | **Plane Project Hub** (version label `v1` = Plane major version; Plane tags releases `v1.x.y`) |
 | Description | Issues, sprints, docs and roadmaps. Full Plane stack, no per-seat fees. (81 chars, unchanged from LISTINGS.md) |
 | Category | Other |
 | Tags | plane, project-management, issues, jira-alternative, linear-alternative, kanban |
